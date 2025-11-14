@@ -1,0 +1,17 @@
+# Node modules and dependencies
+node_modules
+npm-debug.log
+yarn-error.log
+
+# Build output
+build
+dist
+
+# Misc
+.DS_Store
+*.env
+.vscode
+.idea
+.git
+.gitignore
+Dockerfile

@@ -1,0 +1,13 @@
+version: '3.8'
+services:
+ react_news:
+  build: .
+  container_name: react_news
+  ports:
+    - "3000:3000"
+  restart: always
+  environment:
+    - NODE_ENV=production
+     
+
+
